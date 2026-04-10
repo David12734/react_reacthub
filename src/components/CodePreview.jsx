@@ -30,6 +30,7 @@ export default function CodePreview({ code, language = "jsx", title = "jsx" }) {
 
   return (
     <div className="bg-[#161b27] border border-white/8 rounded-2xl overflow-hidden">
+      
       {/* Window chrome */}
       <div className="flex items-center justify-between px-4 py-2.5 border-b border-white/5">
         <div className="flex items-center gap-3">

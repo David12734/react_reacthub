@@ -178,7 +178,6 @@ export default function Playground() {
         ))}
       </div>
 
-      {/* Editor + Preview — side by side on desktop, tabbed on mobile */}
       <div className="md:grid md:grid-cols-2 md:gap-4 mb-4 md:mb-5">
         {/* Editor */}
         <div

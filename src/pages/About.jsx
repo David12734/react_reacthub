@@ -37,6 +37,7 @@ const contributors = [
 export default function About() {
   return (
     <div className="max-w-3xl mx-auto space-y-6 md:space-y-8">
+        
       {/* Header */}
       <div className="flex items-center gap-4 md:gap-5">
         <div className="w-20 h-20 md:w-28 md:h-28 rounded-2xl bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center shadow-xl shadow-purple-500/20 text-3xl md:text-4xl font-black text-white shrink-0">

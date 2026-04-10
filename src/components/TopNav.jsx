@@ -14,6 +14,7 @@ export default function TopNav() {
 
   return (
     <header className="fixed top-0 left-0 md:left-16 right-0 z-40 h-14 flex items-center justify-between px-4 md:px-6 border-b border-white/5 bg-[#0d1117]/80 backdrop-blur-md">
+     
       {/* Mobile: logo + title | Desktop: just title */}
       <div className="flex items-center gap-3">
         <Link
@@ -33,7 +34,7 @@ export default function TopNav() {
       </div>
 
       <div className="flex items-center gap-2 md:gap-3">
-        
+
         {/* Search — hidden on smallest screens */}
         <div className="hidden sm:flex items-center gap-2 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 text-sm text-gray-400 w-40 md:w-52 cursor-pointer hover:bg-white/8 transition-colors">
           <Search size={13} />
